@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - InfoAlunos Replica</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="page">
+  <div class="card">
+    <form id="loginForm">
+      <div class="card-title">Universidade da Madeira</div>
+
+      <label for="aluno">Nº de Aluno</label>
+      <input type="text" id="aluno" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required>
+
+      <button type="submit">Entrar</button>
+
+      <div class="recover">
+        <a href="#">Recuperar password</a>
+      </div>
+    </form>
+
+    <!-- Mensagem de sucesso escondida por defeito -->
+    <div class="alert" id="alertBox">
+      ✅ Login efetuado com sucesso.
+    </div>
+  </div>
+</div>
+
+<!-- Script externo -->
+<script src="login.js"></script>
+
+</body>
+</html>
